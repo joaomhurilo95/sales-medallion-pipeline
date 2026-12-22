@@ -1,0 +1,62 @@
+# Data contract: what the pipeline expects to receive for the "customers" entity.
+# Validated in raw -> bronze. A file that breaks the contract goes to quarantine with the reason.
+entity: customers
+version: 1
+description: Customer master data exported by the CRM.
+owner: crm-team
+
+source:
+  folder: customers                 # relative to RAW_PATH
+  accepted_formats: [csv, json, parquet, txt]
+  csv_delimiter: ","
+  txt_delimiter: "|"
+  on_extra_columns: ignore_and_log  # unknown columns are dropped from bronze and reported
+
+primary_key: [customer_id]
+
+# Column names are compared after standardization to snake_case, in any order.
+# "type" is the target type applied in silver; bronze keeps everything as string.
+columns:
+  - name: customer_id
+    type: string
+    required: true
+    nullable: false
+    description: Business key, format C0000.
+  - name: full_name
+    type: string
+    required: true
+    nullable: false
+  - name: email
+    type: string
+    required: true
+    nullable: true
+  - name: phone
+    type: string
+    required: false
+    nullable: true
+  - name: birth_date
+    type: date
+    required: false
+    nullable: true
+  - name: city
+    type: string
+    required: true
+    nullable: true
+  - name: state
+    type: string
+    required: true
+    nullable: true
+    description: Brazilian state code (UF), two letters.
+  - name: signup_date
+    type: date
+    required: true
+    nullable: false
+  - name: segment
+    type: string
+    required: false
+    nullable: true
+    allowed_values: [retail, smb, enterprise]
+  - name: is_active
+    type: boolean
+    required: true
+    nullable: true

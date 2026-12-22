@@ -1,0 +1,8 @@
+# Python libraries for the jobs inside EMR-local. PySpark itself is NOT installed from pip:
+# the image's own Spark (/opt/spark/python) is used, so the Delta jars in /opt/spark/jars are picked up.
+# delta-spark is installed with --no-deps in the Dockerfile for the same reason.
+importlib-metadata==8.5.0
+pyyaml==6.0.2
+psycopg2-binary==2.9.10
+pytest==8.3.4
+chispa==0.10.1

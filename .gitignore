@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.pytest_cache/
+spark-warehouse/
+metastore_db/
+derby.log
+data/lake/
+# private working notes (sessions, tasks, plan)
+_trabalho/

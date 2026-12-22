@@ -1,0 +1,81 @@
+order_id,order_date,customer_id,product_sku,product_name,category,quantity,unit_price,discount_pct,payment_method,status,channel,shipping_city
+ORD-20001,2026-09-09,C0026,SKU-5001,LED Desk Lamp,Home,3,219.90,0,credit_card,processing,web,São Paulo
+ORD-20002,2026-09-11,C0038,SKU-5001,LED Desk Lamp,Home,2,219.90,0.15,boleto,cancelled,web,Porto Alegre
+ORD-20003,2026-10-04,C0020,SKU-2001,Office Chair,Furniture,2,1299.00,0,debit_card,cancelled,web,São Paulo
+ORD-20004,2026-11-19,C0005,SKU-4001,Running Shoes,Sports,2,549.99,0,pix,processing,app,Rio de Janeiro
+ORD-20005,2026-09-09,C0019,SKU-3001,Coffee Beans 1kg,Grocery,1,89.90,0,pix,returned,marketplace,Curitiba
+ORD-20006,2026-12-13,C0001,SKU-5001,LED Desk Lamp,Home,3,219.90,0.1,boleto,delivered,web,Curitiba
+ORD-20007,2026-09-14,C0010,SKU-1002,Wireless Mouse,Electronics,3,129.90,0.1,boleto,cancelled,marketplace,Belo Horizonte
+ORD-20008,2026-09-27,C0017,SKU-3001,Coffee Beans 1kg,Grocery,3,"R$ 89,90",0.15,debit_card,cancelled,web,Campinas
+ORD-20009,2026-12-16,C0001,SKU-3002,Green Tea Box,Grocery,1,34.50,0,boleto,DELIVERED ,marketplace,Curitiba
+ORD-20010,10/11/2026,C0036,SKU-4001,Running Shoes,Sports,3,549.99,0.05,credit_card,delivered,web,Rio de Janeiro
+ORD-20011,2026-11-14,C0028,SKU-3001,Coffee Beans 1kg,Grocery,2,89.90,0,pix,delivered,app,Porto Alegre
+ORD-20012,2026-10-16,C0016,SKU-1001,Notebook Pro 14,Electronics,0,6499.90,0.15,credit_card,cancelled,marketplace,Recife
+ORD-20013,2026-12-20,C0027,SKU-2001,Office Chair,Furniture,1,1299.00,0,credit_card,shipped,marketplace,Porto Alegre
+ORD-20014,2026-12-12,C0016,SKU-3002,Green Tea Box,Grocery,3,34.50,,boleto,shipped,marketplace,Campinas
+ORD-20015,2026-12-19,C9999,SKU-1001,Notebook Pro 14,Electronics,2,6499.90,0,debit_card,cancelled,app,Belo Horizonte
+ORD-20016,2026-11-24,C0022,SKU-1001,Notebook Pro 14  ,Electronics,1,"R$ 6.499,90",0.05,boleto,delivered,app,Porto Alegre
+ORD-20017,2026-10-22,C0022,SKU-4002,Yoga Mat,Sports,3,149.00,0.1,credit_card,delivered,app,Rio de Janeiro
+ORD-20018,2026-10-04,C0039,SKU-5001,LED Desk Lamp,Home,1,219.90,0,debit_card,canceled,marketplace,Porto Alegre
+ORD-20019,2026-11-05,C0037,SKU-5001,LED Desk Lamp,Home,1,219.90,0.05,,cancelled,web,Recife
+ORD-20020,06-11-26,C0013,SKU-1001,Notebook Pro 14,Electronics,5,6499.90,0.1,boleto,returned,web,Porto Alegre
+ORD-20021,2026-12-02,C0020,SKU-1002,Wireless Mouse,Electronics,1,129.90,0.1,debit_card,cancelled,app,Curitiba
+ORD-20022,2026-09-17,C0025,SKU-4002,Yoga Mat,Sports,1,149.00,0.05,pix,processing,marketplace,Curitiba
+ORD-20023,2026-11-10,C0020,SKU-3002,Green Tea Box,Grocery,5,34.50,0,boleto,shipped,app,Porto Alegre
+ORD-20024,2026-10-27,C0014,SKU-4001,Running Shoes,Sports,two,"R$ 549,99",0.15,debit_card,shipped,marketplace,Campinas
+ORD-20025,2026-11-24,C0022,SKU-4002,Yoga Mat,Sports,3,149.00,0.1,credit_card,shipped,marketplace,Curitiba
+ORD-20026,2026-12-13,C0002,SKU-2001,Office Chair,Furniture,1,1299.00,0,credit_card,shipped,app,Campinas
+ORD-20027,2026-10-24,C0013,SKU-4001,Running Shoes,Sports,3,549.99,0.1,debit_card,DELIVERED ,app,Belo Horizonte
+ORD-20028,2026-12-06,C0028,SKU-1001,Notebook Pro 14,Electronics,5,6499.90,10%,pix,shipped,marketplace,Salvador
+ORD-20029,2026-10-02,C0030,SKU-4002,Yoga Mat,Sports,5,149.00,0,pix,returned,marketplace,Porto Alegre
+ORD-20030,2026-11-18 00:00:00,,SKU-4001,Running Shoes,Sports,5,549.99,0.15,debit_card,processing,app,Rio de Janeiro
+ORD-20031,2026-12-06,C0018,SKU-2002,Standing Desk,Furniture,1,2899.00,0.15,debit_card,shipped,app,Salvador
+ORD-20032,2026-12-01,C0018,SKU-1002,Wireless Mouse  ,Electronics,1,"R$ 129,90",0,boleto,cancelled,marketplace,Campinas
+ORD-20033,2026-09-20,C0010,SKU-1003,Mechanical Keyboard,Electronics,1,459.00,0.05,pix,delivered,app,Recife
+ORD-20034,2026-11-09,C0004,SKU-3001,Coffee Beans 1kg,Grocery,2,89.90,0.05,pix,returned,app,São Paulo
+ORD-20035,2026-10-19,C0023,SKU-5001,LED Desk Lamp,Home,2,219.90,0,boleto,returned,app,Belo Horizonte
+ORD-20036,2026-09-29,C0032,SKU-4001,Running Shoes,Sports,0,549.99,0.05,credit_card,canceled,app,Recife
+ORD-20037,2026-11-19,C0026,SKU-1003,Mechanical Keyboard,Electronics,2,459.00,0,credit_card,delivered,marketplace,Recife
+ORD-20038,2026-12-20,C0004,SKU-1003,Mechanical Keyboard,Electronics,2,459.00,0,,returned,app,Belo Horizonte
+ORD-20039,2026-10-12,C0018,SKU-4001,Running Shoes,Sports,1,549.99,0.05,debit_card,cancelled,web,Salvador
+ORD-20040,05/12/2026,C0023,SKU-1001,Notebook Pro 14,Electronics,2,"R$ 6.499,90",0,pix,delivered,marketplace,São Paulo
+ORD-20041,2026-09-26,C0040,SKU-2001,Office Chair,Furniture,5,1299.00,0,pix,shipped,web,Salvador
+ORD-20042,2026-11-12,C0017,SKU-1002,Wireless Mouse,Electronics,1,129.90,10%,boleto,shipped,marketplace,Campinas
+ORD-20043,2026-09-14,C0020,SKU-2002,Standing Desk,Furniture,2,2899.00,0,debit_card,returned,marketplace,Belo Horizonte
+ORD-20044,2026-11-15,C0016,SKU-1002,Wireless Mouse,Electronics,3,129.90,0.15,credit_card,cancelled,marketplace,Campinas
+ORD-20045,2026-12-10,C9999,SKU-5001,LED Desk Lamp,Home,1,219.90,0,debit_card,canceled,web,Porto Alegre
+ORD-20046,2026-09-14,C0030,SKU-4001,Running Shoes,Sports,2,549.99,0,pix,returned,web,Curitiba
+ORD-20047,2026-12-13,C0030,SKU-5001,LED Desk Lamp,Home,2,219.90,0.05,debit_card,processing,app,Porto Alegre
+ORD-20048,2026-12-16,C0029,SKU-2001,Office Chair  ,Furniture,two,"R$ 1.299,00",0,pix,returned,marketplace,Recife
+ORD-20049,2026-11-03,C0012,SKU-1001,Notebook Pro 14,Electronics,5,6499.90,0,debit_card,shipped,app,Curitiba
+ORD-20050,2026/10/06,C0018,SKU-3001,Coffee Beans 1kg,Grocery,2,89.90,0.15,credit_card,processing,web,Campinas
+ORD-20051,2026-11-02,C0031,SKU-3002,Green Tea Box,Grocery,2,34.50,0,debit_card,returned,web,Campinas
+ORD-20052,2026-09-29,C0016,SKU-2002,Standing Desk,Furniture,2,2899.00,0.15,boleto,processing,app,Salvador
+ORD-20053,2026-11-07,C0036,SKU-4002,Yoga Mat,Sports,1,149.00,0.05,boleto,cancelled,marketplace,Salvador
+ORD-20054,2026-10-10,C0008,SKU-2002,Standing Desk,Furniture,1,2899.00,0,pix,DELIVERED ,web,Rio de Janeiro
+ORD-20055,2026-12-04,C0038,SKU-2001,Office Chair,Furniture,2,1299.00,0,boleto,delivered,web,Curitiba
+ORD-20056,2026-10-17,C0001,SKU-2001,Office Chair,Furniture,1,"R$ 1.299,00",1.5,pix,cancelled,web,São Paulo
+ORD-20057,2026-11-29,C0032,SKU-2002,Standing Desk,Furniture,1,2899.00,0.15,,delivered,marketplace,Curitiba
+ORD-20058,2026-11-01,C0012,SKU-4001,Running Shoes,Sports,2,549.99,0,credit_card,cancelled,app,Campinas
+ORD-20059,2026-10-22,C0037,SKU-1002,Wireless Mouse,Electronics,2,129.90,0,credit_card,shipped,web,Curitiba
+ORD-20060,2026-10-02 00:00:00,c0003,SKU-1002,Wireless Mouse,Electronics,two,129.90,0.1,pix,processing,app,Salvador
+ORD-20061,2026-10-10,C0004,SKU-3002,Green Tea Box,Grocery,2,34.50,0.1,credit_card,shipped,marketplace,Belo Horizonte
+ORD-20062,2026-11-24,C0016,SKU-2002,Standing Desk,Furniture,1,2899.00,0,pix,processing,web,Rio de Janeiro
+ORD-20063,2026-10-23,C0039,SKU-1001,Notebook Pro 14,Electronics,2,6499.90,0.15,debit_card,shiped,web,Belo Horizonte
+ORD-20064,2026-11-29,C0005,SKU-2002,Standing Desk  ,Furniture,5,"R$ 2.899,00",0.05,pix,cancelled,marketplace,Belo Horizonte
+ORD-20065,2026-09-15,C0010,SKU-3002,Green Tea Box,Grocery,2,34.50,0,boleto,shipped,web,São Paulo
+ORD-20066,2026-12-11,C0037,SKU-1003,Mechanical Keyboard,Electronics,1,459.00,0.1,boleto,returned,web,Salvador
+ORD-20067,2026-11-29,C0033,SKU-2002,Standing Desk,Furniture,2,2899.00,0,debit_card,returned,web,São Paulo
+ORD-20068,2026-12-04,C0017,SKU-3002,Green Tea Box,Grocery,1,34.50,0.1,credit_card,delivered,web,São Paulo
+ORD-20069,2026-11-13,C0031,SKU-2002,Standing Desk,Furniture,1,2899.00,0,debit_card,cancelled,web,Recife
+ORD-20070,2026/09/12,C0027,SKU-4001,Running Shoes,Sports,2,549.99,,boleto,cancelled,marketplace,Campinas
+ORD-20071,2026-11-28,C0026,SKU-3002,Green Tea Box,Grocery,2,34.50,0,credit_card,returned,web,Porto Alegre
+ORD-20072,2026-10-12,C0033,SKU-2002,Standing Desk,Furniture,-1,"R$ 2.899,00",0.05,credit_card,DELIVERED ,app,Recife
+ORD-20073,2026-10-17,C0029,SKU-4002,Yoga Mat,Sports,2,149.00,0.05,credit_card,shipped,app,Rio de Janeiro
+ORD-20074,2026-10-27,C0008,SKU-2002,Standing Desk,Furniture,3,2899.00,0.05,credit_card,processing,web,Rio de Janeiro
+ORD-20075,2026-11-10,C9999,SKU-2002,Standing Desk,Furniture,1,2899.00,0.1,credit_card,shipped,web,Salvador
+ORD-20076,2026-11-03,C0033,SKU-1003,Mechanical Keyboard,Electronics,3,459.00,0,,returned,app,Salvador
+ORD-20077,2026-10-29,C0025,SKU-2001,Office Chair,Furniture,2,1299.00,0,pix,processing,marketplace,Rio de Janeiro
+ORD-20078,2026-10-06,C0022,SKU-1002,Wireless Mouse,Electronics,5,129.90,0.05,boleto,delivered,app,Curitiba
+ORD-20079,2026-11-14,C0010,SKU-5001,LED Desk Lamp,Home,3,219.90,0.05,debit_card,processing,app,Porto Alegre
+ORD-20080,2026-11-10 00:00:00,C0025,SKU-3001,Coffee Beans 1kg  ,Grocery,5,"R$ 89,90",0.1,debit_card,cancelled,web,Belo Horizonte

@@ -1,0 +1,73 @@
+# Data contract: what the pipeline expects to receive for the "orders" entity.
+# Orders arrive from two channels: the e-commerce export (CSV) and the marketplace feed (JSON,
+# different column order and an extra "partner_ref" column). Both must pass the same contract.
+entity: orders
+version: 1
+description: One row per order line, exported daily by the e-commerce platform and the marketplace.
+owner: ecommerce-team
+
+source:
+  folder: orders
+  accepted_formats: [csv, json, parquet, txt]
+  csv_delimiter: ","
+  txt_delimiter: "|"
+  on_extra_columns: ignore_and_log
+
+primary_key: [order_id]
+
+columns:
+  - name: order_id
+    type: string
+    required: true
+    nullable: false
+  - name: order_date
+    type: date
+    required: true
+    nullable: false
+  - name: customer_id
+    type: string
+    required: true
+    nullable: false
+  - name: product_sku
+    type: string
+    required: true
+    nullable: false
+  - name: product_name
+    type: string
+    required: true
+    nullable: true
+  - name: category
+    type: string
+    required: true
+    nullable: true
+  - name: quantity
+    type: integer
+    required: true
+    nullable: false
+  - name: unit_price
+    type: decimal(12,2)
+    required: true
+    nullable: false
+  - name: discount_pct
+    type: decimal(5,4)
+    required: false
+    nullable: true
+  - name: payment_method
+    type: string
+    required: true
+    nullable: true
+    allowed_values: [credit_card, debit_card, pix, boleto]
+  - name: status
+    type: string
+    required: true
+    nullable: false
+    allowed_values: [processing, shipped, delivered, cancelled, returned]
+  - name: channel
+    type: string
+    required: true
+    nullable: true
+    allowed_values: [web, app, marketplace]
+  - name: shipping_city
+    type: string
+    required: false
+    nullable: true

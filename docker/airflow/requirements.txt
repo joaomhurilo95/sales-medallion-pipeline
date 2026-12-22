@@ -1,0 +1,7 @@
+# Python libraries for the Airflow image (same job libraries as emr-local)
+pyspark==3.5.3
+delta-spark==3.2.1
+pyyaml==6.0.2
+psycopg2-binary==2.9.10
+pytest==8.3.4
+chispa==0.10.1

@@ -1,0 +1,43 @@
+customer_id,full_name,email,phone,birth_date,city,state,signup_date,segment,is_active
+C0001,Diego Silva,diego.silva1@example.com,(11) 90000-0001,1970-12-26,Curitiba,PR,2023-08-17,Retail,true
+C0002,Samuel Souza,samuel.souza2@example.com,(11) 90000-0002,1961-06-04,Recife,PE,2023-01-31,Retail,true
+C0003,Henrique Lima,henrique.lima3@example.com,(11) 90000-0003,1985-03-05,São Paulo,SP,2023-07-23,Enterprise,false
+C0004,Henrique Nascimento,henrique.nascimento4@example.com,(11) 90000-0004,1996-04-22,Curitiba,PR,2025-06-09,Retail,
+C0005,Nicolas Rodrigues,nicolas.rodrigues5@example.com,(11) 90000-0005,1966-12-22,Curitiba,PR,09/08/2023,SMB,true
+C0006,Marina Souza,marina.souza6@example.com,(11) 90000-0006,1998-01-06,Porto Alegre,rs,2023-12-19,Enterprise,false
+C0007,  BRUNO NASCIMENTO ,bruno.nascimento7@example.com,(11) 90000-0007,1976-12-23,Campinas,SP,2023-03-22,Enterprise,false
+C0008,Vinicius Rodrigues,vinicius.rodrigues8@example.com,(11) 90000-0008,1991-08-09,Belo Horizonte,MG,2023-03-13,Retail,TRUE
+C0009,João Souza,joao.souza9example.com,(11) 90000-0009,1998-11-13,Belo Horizonte,MG,2023-04-14,SMB,false
+C0010,Olivia Rodrigues,olivia.rodrigues10@example.com,(11) 90000-0010,1976-08-09,Rio de Janeiro,RJ,30/12/2023,Retail,false
+C0011,Vinicius Oliveira,vinicius.oliveira11@example.com,,1967-05-01,Belo Horizonte,MG,2024-04-18,SMB,false
+C0012,Samuel Pereira,samuel.pereira12@example.com,(11) 90000-0012,1997-10-22,Porto Alegre,rs,2025-02-25,Retail,TRUE
+C0013,Bruno Rodrigues,bruno.rodrigues13@example.com,(11) 90000-0013,1972-01-04,Recife,PE,2023-03-09,retail,false
+C0014,  PAULO ALMEIDA ,paulo.almeida14@example.com,(11) 90000-0014,1966-05-29,Salvador,BA,2023-09-29,Retail,true
+C0015,Samuel Lima,samuel.lima15@example.com,(11) 90000-0015,1993-07-05,Curitiba,PR,21-08-24,SMB,false
+C0016,Henrique Oliveira,henrique.oliveira16@example.com,(11) 90000-0016,1964-01-29,Salvador,BA,2025-02-12,Retail,1
+C0017,Felipe Almeida,felipe.almeida17@example.com,(11) 90000-0017,2031-02-30,Campinas,SP,2024-01-26,Enterprise,false
+C0018,Renata Costa,renata.costa18example.com,(11) 90000-0018,1990-07-07,São Paulo,São Paulo,2025-01-08,Retail,false
+C0019,Diego Costa,diego.costa19@example.com,(11) 90000-0019,1967-02-04,Recife,PE,2024-04-09,Retail,false
+C0020,Renata Oliveira,renata.oliveira20@example.com,(11) 90000-0020,1999-01-18,Campinas,SP,2024/10/02,SMB,yes
+C0021,  FELIPE LIMA ,felipe.lima21@example.com,(11) 90000-0021,1986-11-13,São Paulo,SP,2023-11-28,SMB,true
+C0022,Diego Rodrigues,diego.rodrigues22@example.com,,1970-09-28,Curitiba,PR,2023-03-01,Retail,true
+C0023,Carla Nascimento,carla.nascimento23@example.com,(11) 90000-0023,1994-02-12,Campinas,SP,2024-06-29,Retail,true
+C0024,Paulo Lima,paulo.lima24@example.com,(11) 90000-0024,1971-11-21,Rio de Janeiro,rj,2024-06-24,Enterprise,1
+C0025,Samuel Pereira,samuel.pereira25@example.com,(11) 90000-0025,1977-11-24,Curitiba,PR,2024-11-18 00:00:00,Enterprise,false
+C0026,Renata Nascimento,renata.nascimento26@example.com,(11) 90000-0026,1971-02-13,Campinas,SP,2023-08-19,retail,false
+C0027,Tatiana Lima,tatiana.lima27example.com,(11) 90000-0027,1986-05-25,Belo Horizonte,MG,2023-08-14,Retail,true
+C0028,  BRUNO PEREIRA ,bruno.pereira28@example.com,(11) 90000-0028,2000-08-12,Campinas,SP,2023-02-02,SMB,0
+C0029,Henrique Costa,henrique.costa29@example.com,(11) 90000-0029,1969-08-11,Salvador,BA,2024-07-06,Retail,false
+C0030,Henrique Nascimento,henrique.nascimento30@example.com,(11) 90000-0030,1968-07-16,Recife,pe,07-04-23,Retail,false
+C0031,Nicolas Almeida,nicolas.almeida31@example.com,(11) 90000-0031,1998-10-01,Salvador,BA,2025-01-16,Retail,true
+C0032,Bruno Almeida,bruno.almeida32@example.com,(11) 90000-0032,1995-11-29,Porto Alegre,RS,2025-06-01,Retail,1
+C0033,Gabriela Lima,gabriela.lima33@example.com,,1966-04-15,Salvador,BA,2024-03-08,Retail,false
+C0034,Olivia Pereira,olivia.pereira34@example.com,(11) 90000-0034,1979-11-17,Campinas,SP,2025-04-07,Enterprise,true
+C0035,  BRUNO LIMA ,bruno.lima35@example.com,(11) 90000-0035,1964-03-08,São Paulo,SP,2025-08-06 00:00:00,Retail,true
+C0036,Paulo Nascimento,paulo.nascimento36example.com,(11) 90000-0036,1998-10-14,Belo Horizonte,mg,2024-02-15,Retail,N
+C0037,Ana Almeida,ana.almeida37@example.com,(11) 90000-0037,1995-03-04,Curitiba,PR,2025-03-14,SMB,false
+C0038,Nicolas Lima,nicolas.lima38@example.com,(11) 90000-0038,1966-12-11,Salvador,BA,2023-07-14,SMB,true
+C0039,Bruno Araújo,bruno.araujo39@example.com,(11) 90000-0039,1993-07-20,São Paulo,SP,2023-11-18,,true
+C0040,Paulo Lima,paulo.lima40@example.com,(11) 90000-0040,1962-07-20,Rio de Janeiro,RJ,2025/09/10,Enterprise,Y
+C0003,Henrique Lima,henrique.lima3@example.com,(11) 90000-0003,1985-03-05,São Paulo,SP,2023-07-23,Enterprise,false
+C0010,Olivia Rodrigues,olivia.rodrigues10@example.com,(11) 90000-0010,1976-08-09,Santos,RJ,30/12/2023,Retail,false
