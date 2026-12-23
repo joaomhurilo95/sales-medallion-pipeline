@@ -10,6 +10,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 RAW_PATH = Path(os.environ.get("RAW_PATH", PROJECT_ROOT / "data" / "raw"))
 LAKE_PATH = Path(os.environ.get("LAKE_PATH", PROJECT_ROOT / "data" / "lake"))
+RESULTS_PATH = Path(os.environ.get("RESULTS_PATH", PROJECT_ROOT / "results"))
 CONTRACTS_PATH = Path(os.environ.get("CONTRACTS_PATH", PROJECT_ROOT / "contracts"))
 QUARANTINE_PATH = LAKE_PATH / "quarantine"
 

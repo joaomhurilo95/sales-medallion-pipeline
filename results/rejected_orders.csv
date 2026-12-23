@@ -1,0 +1,12 @@
+order_id,order_date,customer_id,product_sku,quantity,unit_price,order_status,reasons
+ORD-20012,2026-10-16,C0016,SKU-1001,0,6499.90,cancelled,quantity must be a positive integer
+ORD-20024,2026-10-27,C0014,SKU-4001,,549.99,shipped,quantity must be a positive integer
+ORD-20030,2026-11-18,,SKU-4001,5,549.99,processing,customer_id is missing or not in format C0000
+ORD-20036,2026-09-29,C0032,SKU-4001,0,549.99,cancelled,quantity must be a positive integer
+ORD-20048,2026-12-16,C0029,SKU-2001,,1299.00,returned,quantity must be a positive integer
+ORD-20056,2026-10-17,C0001,SKU-2001,1,1299.00,cancelled,discount must be between 0 and 1 (or 0% to 100%)
+ORD-20060,2026-10-02,C0003,SKU-1002,,129.90,processing,quantity must be a positive integer
+ORD-20072,2026-10-12,C0033,SKU-2002,-1,2899.00,delivered,quantity must be a positive integer
+ORD-20084,2026-10-14,C0026,SKU-2002,,2899.00,cancelled,quantity must be a positive integer; discount must be between 0 and 1 (or 0% to 100%)
+ORD-20090,2026-10-03,,SKU-4001,3,549.99,shipped,customer_id is missing or not in format C0000
+ORD-20096,2026-12-05,C0013,SKU-3001,0,89.90,processing,quantity must be a positive integer

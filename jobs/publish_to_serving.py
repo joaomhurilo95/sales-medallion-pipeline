@@ -3,7 +3,7 @@
     python -m jobs.publish_to_serving
 
 If the loaded copy does not match the mirror (row count or control sum), the job fails and the
-product keeps reading the previous version.
+product keeps reading the previous version. After the publication, CSV copies go to results/.
 """
 import logging
 
@@ -11,6 +11,7 @@ from pyspark.sql import SparkSession
 
 from pipeline.job_runtime import configure_logging, parse_job_arguments
 from pipeline.mirror import MIRROR_TABLE_DEFINITIONS
+from pipeline.results import export_published_tables, export_rejected_orders
 from pipeline.serving import publish_blue_green
 from pipeline.settings import lake_table_path
 from pipeline.spark_session import build_spark_session
@@ -35,6 +36,8 @@ def main() -> None:
     spark = build_spark_session("publish_to_serving")
     try:
         run_publish_to_serving(spark)
+        export_published_tables()
+        export_rejected_orders(spark.read.format("delta").load(lake_table_path("silver", "orders")))
     finally:
         spark.stop()
 

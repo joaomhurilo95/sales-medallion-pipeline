@@ -10,6 +10,8 @@ cleans them, calculates the business metrics and publishes the result only after
 
 ▶ **[Watch the video overview](docs/media/pipeline-video.mp4)** (1 min 17 s, narrated)
 
+🧪 **[How to test it, in one image](docs/media/how-to-test.png)**
+
 > Personal portfolio project. All customers and orders are fictional.
 
 ## What it delivers
@@ -23,6 +25,12 @@ cleans them, calculates the business metrics and publishes the result only after
 
 In the sample data, 101 orders are received, 1 duplicate is removed, 11 are held back because of errors and
 **89 valid orders** are published, together with a sales summary for 28 customers.
+
+| Input | Output |
+|---|---|
+| [data/raw](data/raw): 101 orders and the customers, with mistakes | [results/sales_orders.csv](results/sales_orders.csv): 89 valid orders |
+| | [results/customer_sales_summary.csv](results/customer_sales_summary.csv): 28 customers |
+| | [results/rejected_orders.csv](results/rejected_orders.csv): 11 orders and the reasons |
 
 ## The infrastructure
 
@@ -63,7 +71,10 @@ docker compose exec airflow cat /opt/airflow/standalone_admin_password.txt    # 
 1. Open http://localhost:8080 and sign in as `admin`.
 2. Press ▶ on **`sales_01_raw_to_bronze`** and confirm the date. The other three steps start on their own.
    To run a single step, turn off **`run_next_dag`** in the same form.
-3. After about two minutes, see the published result:
+3. After about two minutes, open the **`results`** folder. It has the published tables, and the orders that were
+   held back with the reasons. The copies already in the repository are from the same input, so they should match.
+
+To query the database directly:
 
 ```bash
 docker compose exec postgres psql -U pipeline -d serving -c "SELECT * FROM serving.customer_sales_summary LIMIT 5;"
