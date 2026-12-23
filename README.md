@@ -60,7 +60,7 @@ show what each piece would become in a cloud environment.
 
 ## Try it
 
-You need Docker Desktop, with about 4 GB of free memory.
+You need Docker Desktop, with about 4 GB of free memory. If Docker asks for permission to share the folder, accept it.
 
 ```bash
 cp .env.example .env            # demo credentials, for local use only
