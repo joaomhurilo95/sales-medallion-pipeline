@@ -2,6 +2,8 @@
 
 **Turns messy sales files into verified, business-ready numbers, one controlled step at a time.**
 
+## What it is
+
 Sales data usually arrives from several systems, in different formats, with duplicates, typing errors and
 missing values. Reports built directly on it cannot be trusted. This project receives those files, checks them,
 cleans them, calculates the business metrics and publishes the result only after the totals are verified.
@@ -14,7 +16,7 @@ cleans them, calculates the business metrics and publishes the result only after
 
 > Personal portfolio project. All customers and orders are fictional.
 
-## What it delivers
+## What it has today
 
 | Business need | How the pipeline answers it |
 |---|---|
@@ -28,11 +30,13 @@ In the sample data, 101 orders are received, 1 duplicate is removed, 11 are held
 
 | Input | Output |
 |---|---|
-| [data/raw](data/raw): 101 orders and the customers, with mistakes | [results/sales_orders.csv](results/sales_orders.csv): 89 valid orders |
-| | [results/customer_sales_summary.csv](results/customer_sales_summary.csv): 28 customers |
-| | [results/rejected_orders.csv](results/rejected_orders.csv): 11 orders and the reasons |
+| [input_data](input_data): 101 orders and the customers, with mistakes | [output_data/sales_orders.csv](output_data/sales_orders.csv): 89 valid orders |
+| | [output_data/customer_sales_summary.csv](output_data/customer_sales_summary.csv): 28 customers |
+| | [output_data/rejected_orders.csv](output_data/rejected_orders.csv): 11 orders and the reasons |
 
-## The infrastructure
+## How it works
+
+### The infrastructure
 
 | Component | Role in the project | Why it was chosen |
 |---|---|---|
@@ -45,7 +49,7 @@ In the sample data, 101 orders are received, 1 duplicate is removed, 11 are held
 Everything runs on a single computer. The [technical notes](docs/technical-notes.md#from-local-to-production)
 show what each piece would become in a cloud environment.
 
-## The four steps
+### The four steps
 
 | Step | What happens | Result |
 |---|---|---|
@@ -58,7 +62,7 @@ show what each piece would become in a cloud environment.
 
 📄 **[See it step by step, with real tables from each stage](docs/step-by-step.md)**
 
-## Try it
+## How to use it
 
 You need Docker Desktop, with about 4 GB of free memory. If Docker asks for permission to share the folder, accept it.
 
@@ -71,7 +75,7 @@ docker compose exec airflow cat /opt/airflow/standalone_admin_password.txt    # 
 1. Open http://localhost:8080 and sign in as `admin`.
 2. Press ▶ on **`sales_01_raw_to_bronze`** and confirm the date. The other three steps start on their own.
    To run a single step, turn off **`run_next_dag`** in the same form.
-3. After about two minutes, open the **`results`** folder. It has the published tables, and the orders that were
+3. After about two minutes, open the **`output_data`** folder. It has the published tables, and the orders that were
    held back with the reasons. The copies already in the repository are from the same input, so they should match.
 
 To query the database directly:
@@ -80,13 +84,17 @@ To query the database directly:
 docker compose exec postgres psql -U pipeline -d serving -c "SELECT * FROM serving.customer_sales_summary LIMIT 5;"
 ```
 
-## Learn more
+### Learn more
 
 - [Step by step](docs/step-by-step.md): the same orders followed from the original file to the final table
 - [Technical notes](docs/technical-notes.md): design decisions, repository layout, tests and path to production
 - [Data issues](docs/data-issues.md): the 19 problems planted in the sample files and where each one is handled
 
-## How this project was built
+## Status
+
+Finished. Published as a portfolio project.
+
+### How this project was built
 
 Architecture, data contract design and review by João Mhurilo; implementation pair-programmed with an AI
 assistant (Claude) under that direction.

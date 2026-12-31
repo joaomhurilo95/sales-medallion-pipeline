@@ -11,7 +11,7 @@ from airflow.operators.bash import BashOperator
 from airflow.operators.python import ShortCircuitOperator
 from airflow.operators.trigger_dagrun import TriggerDagRunOperator
 
-PROJECT_FOLDER = "/opt/project"
+PROJECT_FOLDER = "/opt/project/app"
 RUN_NEXT_DAG_FIELD = "run_next_dag"
 
 

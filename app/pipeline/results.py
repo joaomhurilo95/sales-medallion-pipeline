@@ -26,7 +26,7 @@ def export_published_tables() -> None:
                 )
                 with open(RESULTS_PATH / f"{table_name}.csv", "w", encoding="utf-8", newline="") as csv_file:
                     cursor.copy_expert(query, csv_file)
-                logger.info("results/%s.csv written", table_name)
+                logger.info("output_data/%s.csv written", table_name)
     finally:
         connection.close()
 
@@ -40,4 +40,4 @@ def export_rejected_orders(silver_orders: DataFrame) -> None:
         writer.writerow([*REJECTED_ORDER_COLUMNS, "reasons"])
         for row in rejected_orders.collect():
             writer.writerow([*(row[name] for name in REJECTED_ORDER_COLUMNS), "; ".join(row["_dq_errors"])])
-    logger.info("results/rejected_orders.csv written")
+    logger.info("output_data/rejected_orders.csv written")

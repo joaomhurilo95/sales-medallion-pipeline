@@ -4,6 +4,4 @@ __pycache__/
 spark-warehouse/
 metastore_db/
 derby.log
-data/lake/
-# private working notes (sessions, tasks, plan)
-_trabalho/
+output_data/lake/

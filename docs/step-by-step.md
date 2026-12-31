@@ -1,7 +1,7 @@
 # Step by step: following real orders through the pipeline
 
 This page follows a few orders from the original file to the final table. The rows come from the sample files in
-`data/raw/` (fictional data, batch `2026-12-20`), and the tables show what the pipeline produced.
+`input_data/` (fictional data, batch `2026-12-20`), and the tables show what the pipeline produced.
 Only the most relevant columns are shown.
 
 | | Orders | What changed |
@@ -47,7 +47,7 @@ The customer file has its own problems:
 **Airflow DAG:** `sales_01_raw_to_bronze`
 
 **What it does**
-1. Checks each file against its data contract, the agreed list of columns and formats (`contracts/orders.yaml`).
+1. Checks each file against its data contract, the agreed list of columns and formats (`app/contracts/orders.yaml`).
 2. Combines the CSV and the JSON into one table, matching columns by name. The extra `partner_ref` is ignored.
 3. Adds control columns: which file each row came from, and when it was loaded.
 

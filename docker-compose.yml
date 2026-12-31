@@ -1,11 +1,11 @@
-# Local stack: Airflow orchestrates PySpark jobs; the Delta lake lives in ./data/lake;
+# Local stack: Airflow orchestrates PySpark jobs; the Delta lake lives in ./output_data/lake;
 # PostgreSQL is both Airflow's metadata DB and the serving database the "product" reads from.
 #   make up    -> start everything         make down -> stop
 #   Airflow UI  http://localhost:8080      Postgres  localhost:5432 (db "serving")
 
 x-project-env: &project-env
-  LAKE_PATH: /opt/project/data/lake
-  RAW_PATH: /opt/project/data/raw
+  LAKE_PATH: /opt/project/output_data/lake
+  RAW_PATH: /opt/project/input_data
   SERVING_DB_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/serving
 
 services:
@@ -18,14 +18,14 @@ services:
     ports: ["127.0.0.1:5432:5432"]   # reachable from this machine only
     volumes:
       - pg-data:/var/lib/postgresql/data
-      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+      - ./app/docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER}"]
       interval: 5s
       retries: 20
 
   airflow:
-    build: docker/airflow
+    build: app/docker/airflow
     # standalone = webserver + scheduler in one container; enough for a local demo.
     # The pid file survives in the volume when the container stops and could block the webserver.
     command: ["bash", "-c", "rm -f /opt/airflow/airflow-webserver.pid && exec airflow standalone"]
@@ -34,7 +34,7 @@ services:
       AIRFLOW__CORE__EXECUTOR: LocalExecutor
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/airflow
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
-      AIRFLOW__CORE__DAGS_FOLDER: /opt/project/dags
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/project/app/dags
       # by default Airflow skips files without the word "airflow"; ours import it through common/
       AIRFLOW__CORE__DAG_DISCOVERY_SAFE_MODE: "false"
     ports: ["127.0.0.1:8080:8080"]
@@ -46,7 +46,7 @@ services:
 
   emr-local:   # on-demand: `make shell`, `make test`, `make run ...`
     profiles: ["tools"]
-    build: docker/emr-local
+    build: app/docker/emr-local
     environment: *project-env
     volumes: [".:/opt/project"]
     depends_on:

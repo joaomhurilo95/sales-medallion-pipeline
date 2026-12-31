@@ -1,9 +1,9 @@
 """Gera os arquivos de entrada (camada raw) com dados de vendas fictícios e problemas de propósito.
 
-Uso: python scripts/generate_raw_data.py
-Saída: data/raw/customers/customers_2026-12-20.csv
-       data/raw/orders/orders_2026-12-20.csv
-       data/raw/orders/orders_2026-12-20_marketplace.json  (mesma entidade, outro formato e outra ordem de colunas)
+Uso: python app/scripts/generate_raw_data.py
+Saída: input_data/customers/customers_2026-12-20.csv
+       input_data/orders/orders_2026-12-20.csv
+       input_data/orders/orders_2026-12-20_marketplace.json  (mesma entidade, outro formato e outra ordem de colunas)
 
 Tudo é inventado (seed fixa, então o resultado é sempre o mesmo). Os problemas inseridos estão listados em
 docs/data-issues.md, para o README mostrar o que cada camada corrige.
@@ -13,8 +13,8 @@ from datetime import date, timedelta
 from pathlib import Path
 
 random.seed(42)
-ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "data" / "raw"
+ROOT = Path(__file__).resolve().parents[2]
+RAW = ROOT / "input_data"
 
 FIRST = ["Ana", "Bruno", "Carla", "Diego", "Elisa", "Felipe", "Gabriela", "Henrique", "Isabela", "João", "Karina",
          "Leonardo", "Marina", "Nicolas", "Olivia", "Paulo", "Renata", "Samuel", "Tatiana", "Vinicius"]

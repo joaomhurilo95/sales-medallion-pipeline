@@ -7,7 +7,7 @@ pytest.importorskip("airflow")
 
 from airflow.models import DagBag
 
-DAGS_FOLDER = Path(__file__).parent.parent / "dags"
+DAGS_FOLDER = Path(__file__).parent.parent / "app" / "dags"
 NEXT_DAG_BY_DAG = {
     "sales_01_raw_to_bronze": "sales_02_bronze_to_silver",
     "sales_02_bronze_to_silver": "sales_03_silver_to_gold",

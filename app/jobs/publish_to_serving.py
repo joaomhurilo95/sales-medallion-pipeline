@@ -3,7 +3,7 @@
     python -m jobs.publish_to_serving
 
 If the loaded copy does not match the mirror (row count or control sum), the job fails and the
-product keeps reading the previous version. After the publication, CSV copies go to results/.
+product keeps reading the previous version. After the publication, CSV copies go to output_data/.
 """
 import logging
 

@@ -30,7 +30,7 @@ pipeline: env   ## run the whole pipeline by hand, without Airflow
 	$(MAKE) run JOB=silver_to_gold && $(MAKE) run JOB=gold_to_mirror && $(MAKE) run JOB=publish_to_serving
 
 data:           ## regenerate the sample raw files
-	python scripts/generate_raw_data.py
+	python app/scripts/generate_raw_data.py
 
 logs:
 	docker compose logs -f airflow

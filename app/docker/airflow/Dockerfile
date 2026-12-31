@@ -20,4 +20,4 @@ RUN set -eux; JARS="$(python -c 'import pyspark,os;print(os.path.join(os.path.di
       curl -fsSLO "$url"; \
     done
 
-ENV PYTHONPATH=/opt/project
+ENV PYTHONPATH=/opt/project/app
